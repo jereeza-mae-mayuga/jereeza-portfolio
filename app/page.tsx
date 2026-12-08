@@ -370,7 +370,7 @@ export default function Home() {
             Feel free to reach out about projects, collaboration, or opportunities.
           </p>
           <div className="contact-actions">
-            <a href="mailto:YOUR_EMAIL_HERE" className="btn btn-primary">
+            <a href="mailto:mayugajereeza@gmail.com" className="btn btn-primary">
               <Mail size={18} /> Say hello
             </a>
             <a
