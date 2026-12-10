@@ -22,7 +22,6 @@ export const projects = [
       "ESP32-CAM",
       "Next.js",
       "MongoDB",
-      "Flutter",
       "Node.js",
       "PlatformIO",
       "Cloudinary",
