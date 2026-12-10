@@ -26,7 +26,7 @@ import {
 
 const techGroups = [
   { title: "Languages & Markup", items: ["C", "Java", "Python", "JavaScript", "TypeScript", "HTML", "CSS", "Dart", "XML"] },
-  { title: "Frameworks & Development", items: ["React", "Next.js", "Node.js", "Express.js", "Flutter", "Arduino", "PlatformIO", "Ren'Py"] },
+  { title: "Frameworks & Development", items: ["React", "Next.js", "Node.js", "Express.js", "Arduino", "PlatformIO", "Ren'Py"] },
   { title: "Databases & Services", items: ["MongoDB", "Firebase", "Oracle APEX", "Cloudinary"] },
   { title: "Tools & Deployment", items: ["Android Studio", "VS Code", "Apache NetBeans", "Git", "GitHub", "Postman", "Vercel", "Render"] },
   { title: "Digital Art Software", items: ["Clip Studio Paint PRO", "MediBang Paint", "ibisPaint", "Adobe Photoshop", "PaintTool SAI"] },
